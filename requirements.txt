@@ -1,0 +1,6 @@
+streamlit
+requests
+langchain-community
+sentence-transformers
+chromadb
+torch
