@@ -1,0 +1,20 @@
+# Databases
+chroma.sqlite3
+mitre_db/
+886de127-1e4b-4242-a1f5-b8086475122a/
+
+# Media / Recordings
+*.mp4
+*.avi
+*.mov
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.local
